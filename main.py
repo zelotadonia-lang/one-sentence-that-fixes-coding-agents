@@ -1,6 +1,6 @@
 """One system-prompt line that stops coding agents inventing APIs.
 
-The sentence below tells an agent to check the real library docs and
+The sentence below requires an agent to consult the real library docs and
 quote the exact signature before calling any function it has not seen
 in the repo. The program writes that one line, unchanged, to
 /output/entry.txt so the judge can read it.
